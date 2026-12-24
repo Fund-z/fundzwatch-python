@@ -1,5 +1,5 @@
 ---
-title: "Real-Time Funding Alerts with LangChain + FundzWatch"
+title: "Real-Time Funding Alerts with LangChain + Fundz"
 published: true
 description: "What if your Slack bot could tell you every time a competitor raised funding? Let's build that."
 tags: langchain, python, slack, funding, ai-agents
@@ -7,17 +7,17 @@ cover_image: ""
 canonical_url: ""
 ---
 
-# Real-Time Funding Alerts with LangChain + FundzWatch
+# Real-Time Funding Alerts with LangChain + Fundz
 
 What if your Slack bot could tell you every time a competitor raised funding? Or alert you when a prospect in your pipeline just hired a new VP of Engineering?
 
-We're going to build that. A LangChain agent that monitors business events from FundzWatch, formats them into actionable intelligence, and posts them to Slack. The whole thing is about 80 lines of Python.
+We're going to build that. A LangChain agent that monitors business events from Fundz, formats them into actionable intelligence, and posts them to Slack. The whole thing is about 80 lines of Python.
 
 ## What We're Building
 
 A Python script that:
 
-1. Queries the FundzWatch API for the latest funding rounds, acquisitions, and executive hires
+1. Queries the Fundz API for the latest funding rounds, acquisitions, and executive hires
 2. Uses a LangChain agent to analyze and summarize those events
 3. Posts formatted alerts to a Slack channel via webhook
 
@@ -26,7 +26,7 @@ You can run it manually, on a cron, or as part of a larger pipeline.
 ## Prerequisites
 
 - Python 3.9+
-- A FundzWatch API key ([get one free](https://fundzwatch.ai/onboarding))
+- A Fundz API key ([comes with paid Fundz plans](https://app.fundz.net/pricing))
 - An Anthropic or OpenAI API key (for the LLM)
 - A Slack webhook URL ([create one here](https://api.slack.com/messaging/webhooks))
 
@@ -178,7 +178,7 @@ That's what lands in your Slack channel. Every morning. Automatically.
 
 ## Adding Watchlist Monitoring
 
-Want to track specific companies? The FundzWatch tools include a watchlist manager. Add this before the main query:
+Want to track specific companies? The Fundz tools include a watchlist manager. Add this before the main query:
 
 ```python
 # Track your competitors and key prospects
@@ -277,7 +277,7 @@ That's 20 lines. No LLM costs, no agent overhead. Just data into Slack.
 
 ## The Full LangChain Tool Set
 
-The FundzWatch LangChain integration provides four tools:
+The Fundz LangChain integration provides four tools:
 
 | Tool Name | What It Does |
 |-----------|-------------|
@@ -290,9 +290,9 @@ The agent decides which tools to call based on your prompt. Ask it "who raised f
 
 ## Get Your API Key
 
-Free tier: 100 API calls/month, no credit card.
+API access comes with paid Fundz plans.
 
-**[Get a free API key at fundzwatch.ai/onboarding](https://fundzwatch.ai/onboarding)**
+**[See Fundz plans with API access](https://app.fundz.net/pricing)**
 
 ```bash
 pip install fundzwatch[langchain]

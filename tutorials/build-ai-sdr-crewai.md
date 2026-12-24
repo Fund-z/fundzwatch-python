@@ -1,5 +1,5 @@
 ---
-title: "Build an AI SDR Agent with CrewAI + FundzWatch in 15 Minutes"
+title: "Build an AI SDR Agent with CrewAI + Fundz in 15 Minutes"
 published: true
 description: "Your AI agent is only as good as its data. Here's how to give it real-time funding rounds, buyer intent scores, and outreach angles."
 tags: ai, crewai, sales, automation, python
@@ -7,7 +7,7 @@ cover_image: ""
 canonical_url: ""
 ---
 
-# Build an AI SDR Agent with CrewAI + FundzWatch in 15 Minutes
+# Build an AI SDR Agent with CrewAI + Fundz in 15 Minutes
 
 Your AI agent is only as good as its data. You can build the most sophisticated CrewAI pipeline in the world, but if it's working off stale CSVs or generic web scrapes, the output is useless.
 
@@ -17,7 +17,7 @@ Here's how to give your AI SDR agent real-time funding rounds, buyer intent scor
 
 A CrewAI crew with two agents:
 
-1. **Research Agent** -- pulls live business events and AI-scored leads from the FundzWatch API
+1. **Research Agent** -- pulls live business events and AI-scored leads from the Fundz API
 2. **Outreach Agent** -- takes those leads and writes personalized cold emails using the intent signals
 
 The end result: you run one command and get a batch of targeted, personalized outreach emails for companies that just raised funding, hired new executives, or hit other buying triggers.
@@ -25,7 +25,7 @@ The end result: you run one command and get a batch of targeted, personalized ou
 ## Prerequisites
 
 - Python 3.9+
-- A FundzWatch API key ([get one free here](https://fundzwatch.ai/onboarding) -- no credit card)
+- A Fundz API key ([comes with paid Fundz plans](https://app.fundz.net/pricing))
 - An OpenAI API key (for CrewAI's LLM calls)
 
 ## Step 1: Install Dependencies
@@ -34,7 +34,7 @@ The end result: you run one command and get a batch of targeted, personalized ou
 pip install fundzwatch[crewai] crewai crewai-tools
 ```
 
-This installs the FundzWatch SDK with CrewAI tool bindings, plus CrewAI itself.
+This installs the Fundz SDK with CrewAI tool bindings, plus CrewAI itself.
 
 ## Step 2: Set Your API Keys
 
@@ -165,7 +165,7 @@ python ai_sdr.py
 
 When the crew runs, here's the actual flow:
 
-1. The Research Agent calls `get_scored_leads` via the FundzWatch API. This returns leads like:
+1. The Research Agent calls `get_scored_leads` via the Fundz API. This returns leads like:
 
 ```
 Found 10 leads:
@@ -242,7 +242,7 @@ context_task = Task(
 
 ## The Full API Surface
 
-The FundzWatch CrewAI integration gives your agents four tools:
+The Fundz CrewAI integration gives your agents four tools:
 
 | Tool | What It Does |
 |------|-------------|
@@ -253,9 +253,9 @@ The FundzWatch CrewAI integration gives your agents four tools:
 
 ## Get Your API Key
 
-FundzWatch has a free tier -- 100 API calls/month, no credit card required.
+API access comes with paid Fundz plans.
 
-**[Get a free API key at fundzwatch.ai/onboarding](https://fundzwatch.ai/onboarding)**
+**[See Fundz plans with API access](https://app.fundz.net/pricing)**
 
 The SDK is open source: [github.com/fundz/fundzwatch-python](https://github.com/fundz/fundzwatch-python)
 
@@ -265,4 +265,4 @@ pip install fundzwatch[crewai]
 
 ---
 
-*Built something cool with FundzWatch + CrewAI? Drop a link in the comments. I'd like to see what people build with live business event data in their agent pipelines.*
+*Built something cool with Fundz + CrewAI? Drop a link in the comments. I'd like to see what people build with live business event data in their agent pipelines.*

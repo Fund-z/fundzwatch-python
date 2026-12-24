@@ -17,13 +17,13 @@ This takes about 3 minutes to set up. No code. You just edit one JSON file.
 
 Model Context Protocol (MCP) is an open standard that lets AI assistants like Claude connect to external tools and data sources. Instead of being limited to training data, Claude can call live APIs, query databases, and interact with services -- all through a standardized protocol.
 
-The FundzWatch MCP server gives Claude access to real-time business event data: funding rounds, acquisitions, executive hires, government contracts, and AI-scored sales leads.
+The Fundz MCP server gives Claude access to real-time business event data: funding rounds, acquisitions, executive hires, government contracts, and AI-scored sales leads.
 
 ## Setup (3 Minutes)
 
 ### Step 1: Get Your API Key
 
-Go to [fundzwatch.ai/onboarding](https://fundzwatch.ai/onboarding) and grab a free API key. No credit card required. It looks like `fundz_live_abc123...`.
+API access comes with paid Fundz plans: see [fundz.net pricing](https://app.fundz.net/pricing). Create your key in your Fundz account. It looks like `fundz_live_abc123...`.
 
 ### Step 2: Install the MCP Server
 
@@ -37,7 +37,7 @@ That's it. One command.
 
 Open Claude Desktop, then go to **Settings** (gear icon) > **Developer** > **Edit Config**.
 
-This opens your `claude_desktop_config.json` file. Add the FundzWatch server:
+This opens your `claude_desktop_config.json` file. Add the Fundz server:
 
 ```json
 {
@@ -56,7 +56,7 @@ If you already have other MCP servers configured, just add the `"fundzwatch"` en
 
 ### Step 4: Restart Claude Desktop
 
-Quit and reopen Claude Desktop. You should see a hammer icon in the chat input area. Click it and you'll see the FundzWatch tools listed:
+Quit and reopen Claude Desktop. You should see a hammer icon in the chat input area. Click it and you'll see the Fundz tools listed:
 
 - `get_scored_leads`
 - `get_events`
@@ -282,7 +282,7 @@ If you use Claude Code (the CLI version), you can also configure the MCP server 
 }
 ```
 
-Then use the FundzWatch tools directly in your Claude Code sessions.
+Then use the Fundz tools directly in your Claude Code sessions.
 
 ## Pricing
 
@@ -301,7 +301,7 @@ Each Claude message that triggers a tool call uses 1 API call. A typical "get me
 
 That's it. No code, no Python, no pipelines. Just Claude with live business intelligence.
 
-**[Get a free API key at fundzwatch.ai/onboarding](https://fundzwatch.ai/onboarding)**
+**[See Fundz plans with API access](https://app.fundz.net/pricing)**
 
 MCP server source: [github.com/fundz/fundzwatch-mcp](https://github.com/fundz/fundzwatch-mcp)
 

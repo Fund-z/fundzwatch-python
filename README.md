@@ -1,10 +1,12 @@
-# FundzWatch Python SDK
+# Fundz Python SDK
 
 [![PyPI version](https://img.shields.io/pypi/v/fundzwatch.svg)](https://pypi.org/project/fundzwatch/)
 [![Python](https://img.shields.io/pypi/pyversions/fundzwatch.svg)](https://pypi.org/project/fundzwatch/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
-Real-time business event intelligence for AI agents and sales teams.
+Real-time business event intelligence for AI agents and sales teams, from [Fundz](https://www.fundz.net).
+
+> Formerly listed as FundzWatch. It is the same SDK, and the package name, class name and `FUNDZWATCH_API_KEY` variable have not changed, so existing installs keep working.
 
 ```bash
 pip install fundzwatch
@@ -118,13 +120,13 @@ Initialize the client. API key falls back to `FUNDZWATCH_API_KEY` env var.
 
 ## Tutorials
 
-- [Build an AI SDR Agent with CrewAI + FundzWatch](https://github.com/Fund-z/fundzwatch-python/blob/main/tutorials/build-ai-sdr-crewai.md) -- Score leads and automate outreach in 15 minutes
-- [Real-Time Funding Alerts with LangChain + FundzWatch](https://github.com/Fund-z/fundzwatch-python/blob/main/tutorials/langchain-funding-alerts.md) -- Monitor funding rounds and get Slack alerts
+- [Build an AI SDR Agent with CrewAI + Fundz](https://github.com/Fund-z/fundzwatch-python/blob/main/tutorials/build-ai-sdr-crewai.md) -- Score leads and automate outreach in 15 minutes
+- [Real-Time Funding Alerts with LangChain + Fundz](https://github.com/Fund-z/fundzwatch-python/blob/main/tutorials/langchain-funding-alerts.md) -- Monitor funding rounds and get Slack alerts
 - [Turn Claude into Your Business Intelligence Analyst with MCP](https://github.com/Fund-z/fundzwatch-python/blob/main/tutorials/mcp-claude-business-intelligence.md) -- Use natural language to query business events
 
-## Get a Free API Key
+## Get an API Key
 
-Sign up at [fundzwatch.ai/onboarding](https://fundzwatch.ai/onboarding) -- no credit card required.
+API access comes with paid Fundz plans: see [fundz.net pricing](https://app.fundz.net/pricing).
 
 ## Documentation
 
