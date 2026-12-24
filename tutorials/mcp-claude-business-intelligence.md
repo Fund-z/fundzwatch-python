@@ -111,7 +111,7 @@ Here's what each tool does and when Claude will use it.
 
 ### 5. `manage_watchlist`
 
-**What it does:** Add, remove, or list companies on your watchlist. You can track up to 25 companies (free tier) or 250 (Growth tier).
+**What it does:** Add, remove, or list companies on your watchlist.
 
 **When Claude uses it:** When you ask to track, watch, monitor, or follow specific companies.
 
@@ -286,8 +286,7 @@ Then use the Fundz tools directly in your Claude Code sessions.
 
 ## Pricing
 
-- **Free tier:** 100 API calls/month, 25 watchlist slots, no credit card
-- **Growth tier:** 5,000 API calls/month, 250 watchlist slots, priority support
+API access comes with paid Fundz plans: 50 calls a day on Pro and 500 a day on Strategic. See [current pricing](https://app.fundz.net/pricing).
 
 Each Claude message that triggers a tool call uses 1 API call. A typical "get me today's events" query is 1 call. A complex prompt that checks events, pulls leads, and checks the watchlist might use 3-4 calls.
 
